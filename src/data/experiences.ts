@@ -7,11 +7,27 @@ export type Experience = {
 }
 
 export const experiences: Experience[] = [
+
+{
+    id: "swif-swe",
+    role: "Software Engineering Intern",
+    org: "Swif.ai (YC S20)",
+    timeframe: "Sept 2026 – Present",
+    highlights:[
+  "Shipping a UI consistency pass across the GRC compliance dashboard (React, Next.js, TypeScript, Shadcn), taken end-to-end to production",
+  "Migrating log indexing from S3 reads to ClickHouse, cutting query latency from 60+ seconds to ~63ms",
+  "Building a Claude/Anthropic Compliance API integration into the agentic security service (Go, gRPC), including token caching, periodic activity fetching, and 429 rate-limit backoff handling",
+  "Diagnosing and resolving a production OOMKill issue on a Kubernetes-hosted service in collaboration with infrastructure engineering",
+  "Participating in code review and QA cycles via GitLab merge requests to maintain code quality and standards",
+  "Collaborating cross-functionally with founding and infrastructure engineers to scope, implement, and ship features within weekly sprint cycles",
+  "Contributing to technical documentation and presentation materials ahead of UI/UX design phases"
+  ]
+  },
   {
     id: "growme-lead-dev",
     role: "Lead Developer Intern",
     org: "GrowME AI",
-    timeframe: "Apr 2026 – Present",
+    timeframe: "May 2026 – Sept 2026",
     highlights: [
       "Leading end-to-end design and development of the GrowME MVP web application across five core modules",
       "Building the Student Onboarding & DNA Profiling module including multi-step questionnaire, profile dashboard, and completeness engine",
