@@ -40,7 +40,7 @@ export const experiences: Experience[] = [
     id: "growme-lead-dev",
     role: "Lead Developer",
     org: "GrowME AI",
-    timeframe: "May 2026 – Sept 2026",
+    timeframe: "May 2026 – Present",
     highlights: [
       "Leading end-to-end design and development of the GrowME MVP web application across five core modules",
       "Building the Student Onboarding & DNA Profiling module including multi-step questionnaire, profile dashboard, and completeness engine",
