@@ -28,9 +28,10 @@ export const experiences: Experience[] = [
     org: "AngelTrade",
     timeframe: "Aug 2026 – Present",
     highlights: [
-      "Building a Chrome extension that enforces futures traders' own risk rules in real time across trading platforms",
-      "Leading the technical build end to end: extension, backend, rule engine, and platform integrations",
-      "Shipping weekly with a small team, owning architecture and production reliability",
+      "Technical lead for AngelTrade, a real-time risk enforcement layer that stops futures traders from breaking their own rules and blowing up their accounts",
+      "Architected and built the entire system: Chrome extension, backend, rule engine, account supervision, and integrations with Tradovate, TradeSea, and TradingView",
+      "Own every technical decision, code review, and production release, shipping new versions weekly",
+      "Direct a small engineering team, assigning work, reviewing PRs, and setting the technical roadmap",
     ],
   },
   {
