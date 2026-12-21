@@ -24,8 +24,19 @@ export const experiences: Experience[] = [
   ]
   },
   {
+    id: "angeltrade-founding",
+    role: "Founding Engineer",
+    org: "AngelTrade",
+    timeframe: "Aug 2026 – Present",
+    highlights: [
+      "Building a Chrome extension that enforces futures traders' own risk rules in real time across trading platforms",
+      "Leading the technical build end to end: extension, backend, rule engine, and platform integrations",
+      "Shipping weekly with a small team, owning architecture and production reliability",
+    ],
+  },
+  {
     id: "growme-lead-dev",
-    role: "Lead Developer Intern",
+    role: "Lead Developer",
     org: "GrowME AI",
     timeframe: "May 2026 – Sept 2026",
     highlights: [
