@@ -14,13 +14,12 @@ export const experiences: Experience[] = [
     org: "Swif.ai (YC S20)",
     timeframe: "Sept 2026 – Present",
     highlights:[
-  "Shipping a UI consistency pass across the GRC compliance dashboard (React, Next.js, TypeScript, Shadcn), taken end-to-end to production",
-  "Migrating log indexing from S3 reads to ClickHouse, cutting query latency from 60+ seconds to ~63ms",
-  "Building a Claude/Anthropic Compliance API integration into the agentic security service (Go, gRPC), including token caching, periodic activity fetching, and 429 rate-limit backoff handling",
-  "Diagnosing and resolving a production OOMKill issue on a Kubernetes-hosted service in collaboration with infrastructure engineering",
-  "Participating in code review and QA cycles via GitLab merge requests to maintain code quality and standards",
-  "Collaborating cross-functionally with founding and infrastructure engineers to scope, implement, and ship features within weekly sprint cycles",
-  "Contributing to technical documentation and presentation materials ahead of UI/UX design phases"
+  "Own GRC, CLI, MCP, and agentic security surfaces as an intern, scope that previously took two people",
+  "Migrated log indexing from S3 reads to ClickHouse, cutting query latency from 60+ seconds to ~63ms",
+  "Built Claude/Anthropic Compliance API integration into the agentic security service (Go, gRPC) with token caching, periodic activity fetching, and 429 backoff",
+  "Diagnosed and resolved a production OOMKill on a Kubernetes-hosted service with infrastructure engineering",
+  "Shipped a UI consistency pass across the GRC compliance dashboard (React, Next.js, TypeScript, Shadcn) end to end to production",
+  "Trusted with production fixes after a security incident, shipping in weekly sprints with founding and infrastructure engineers"
   ]
   },
   {
