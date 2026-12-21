@@ -29,9 +29,11 @@ export const experiences: Experience[] = [
     timeframe: "Aug 2026 – Present",
     highlights: [
       "Technical lead for AngelTrade, a real-time risk enforcement layer that stops futures traders from breaking their own rules and blowing up their accounts",
-      "Architected and built the entire system: Chrome extension, backend, rule engine, account supervision, and integrations with Tradovate, TradeSea, and TradingView",
-      "Own every technical decision, code review, and production release, shipping new versions weekly",
-      "Direct a small engineering team, assigning work, reviewing PRs, and setting the technical roadmap",
+      "Architected the full monorepo: WXT Chrome extension, Next.js web app, shared TypeScript packages, and Supabase backend with migrations",
+      "Built per-account rule sets and supervision: each trading account is monitored against its own rules, synced live from the web app to the extension",
+      "Shipped extension releases up to 1.12.0, including platform account discovery, trading-period locks, and race-safe config saves",
+      "Built the trade Journal with complete trade records, disconnect recovery, and PostHog product analytics",
+      "Own architecture decisions, code review, release migrations, and production data backfills; direct a small engineering team and set the technical roadmap",
     ],
   },
   {
